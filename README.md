@@ -17,11 +17,11 @@ I’m looking for entry-level roles in **AI engineering, applied machine learnin
 | Project | What to try | Tools |
 | --- | --- | --- |
 | **[Smart Traffic Analytics](https://github.com/pruthviap1/smart-traffic-analytics)** | Replay three simulated vehicle tracks. Only two cross the line. | YOLOv8, ByteTrack, OpenCV |
-| **[Network Anomaly Detection](https://github.com/pruthviap1/pruthviap1/tree/main/network-anomaly-detection)** | Change the alert threshold and count how many extra outliers and false alarms appear. | scikit-learn, Isolation Forest |
+| **[Network Anomaly Detection](https://github.com/pruthviap1/network-anomaly-detection)** | Change the alert threshold and count how many extra outliers and false alarms appear. | scikit-learn, Isolation Forest |
 | **[Lung Disease Detection](https://github.com/pruthviap1/lung-disease-detection)** | Inspect an educational X-ray training pipeline. The demo uses synthetic shapes and has no clinical validation. | PyTorch, multi-label CNN |
-| **[Cyberbullying Detection](https://github.com/pruthviap1/pruthviap1/tree/main/cyberbullying-detection)** | Compare two text classifiers and inspect examples where they misread feedback or praise. | TF-IDF, logistic regression, linear SVM |
+| **[Cyberbullying Detection](https://github.com/pruthviap1/cyberbullying-detection)** | Compare two classifiers and inspect examples where the selected model misread feedback or praise. | TF-IDF, logistic regression, linear SVM |
 
-Each project above includes setup instructions, tests and a `python app.py --demo` command. The demos use sample data and run without an API key. The three assistants also support optional local language models.
+Run `python app.py --demo` after following the setup in any of these seven repositories. The examples use sample data and run without an API key. The three language projects also support optional local language models.
 
 ## Interactive experiments
 

@@ -1,5 +1,7 @@
 # Network Anomaly Detection
 
+> This folder preserves the first version. Visit the **[Network Anomaly Detection repository](https://github.com/pruthviap1/network-anomaly-detection)** for the current code, setup instructions and test runs.
+
 An offline scikit-learn pipeline ranks aggregated traffic records for defensive review. It reads summary columns only. It never connects to monitored machines, captures packets or blocks traffic.
 
 ## Run the example

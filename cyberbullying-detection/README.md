@@ -1,5 +1,7 @@
 # Cyberbullying Detection
 
+> This folder preserves the first version. Visit the **[Cyberbullying Detection repository](https://github.com/pruthviap1/cyberbullying-detection)** for the current code, setup instructions and test runs.
+
 A text-screening experiment for flagging messages that may need a human moderator. It compares word TF-IDF with logistic regression against character TF-IDF with a linear support vector machine.
 
 ## Run the example
