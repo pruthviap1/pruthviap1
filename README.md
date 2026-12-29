@@ -4,6 +4,14 @@ I’m interested in what happens when an AI system is uncertain. Can it show its
 
 I’m looking for entry-level roles in **AI engineering, applied machine learning and agent development**.
 
+## Featured project · [Dispatch Lab](https://github.com/pruthviap1/dispatch-lab)
+
+A field service agent proposes a repair schedule and waits for approval. If a technician becomes unavailable, it discards the old approval, checks backup routes and asks again.
+
+**LangGraph · MCP · FastAPI · SQLite** &nbsp; [See the console](https://github.com/pruthviap1/dispatch-lab/blob/main/docs/console.png) · [Explore the benchmark](https://github.com/pruthviap1/dispatch-lab#what-the-benchmark-measures)
+
+Across 120 synthetic shifts, the impact-first planner covered 400 visits. Assigning the nearest eligible technician in ticket order covered 353. The repository includes an offline demo and tests for stale decisions, retries and restarts.
+
 ## Research and document assistants
 
 | Project | What to try | Tools |
