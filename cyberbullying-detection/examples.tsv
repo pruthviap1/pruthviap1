@@ -1,0 +1,129 @@
+split	label	text
+train	0	Thanks for sharing the notes with everyone
+train	0	Can you help me fix this bug
+train	0	I disagree with the design but the chart is clear
+train	0	Your last answer helped me understand the question
+train	0	Please move this thread to the study channel
+train	0	That joke made me laugh
+train	0	I made a mistake in my submission
+train	0	This level is hard but we can practice
+train	0	I think your idea needs more examples
+train	0	We should include the new student
+train	0	Could you explain that step again
+train	0	I lost the match and want to improve
+train	0	You did well on the last round
+train	0	Stop calling people names in this group
+train	0	Nobody deserves to be mocked for asking
+train	0	The game kept crashing on my laptop
+train	0	We all need a break after class
+train	0	Your project has a small issue in the login page
+train	0	I am not sure the result is correct
+train	0	That was a terrible server outage
+train	0	Let's invite them to play this weekend
+train	0	I can review the code if you like
+train	0	My camera stopped working in the meeting
+train	0	I am sorry I interrupted you
+train	0	I wish the class started a bit later
+train	0	Can we talk about what went wrong
+train	0	That was a silly typo in my post
+train	0	This video is too long for the presentation
+train	0	You can join us for the next game
+train	0	I think the first solution was better
+train	0	Please let everyone finish speaking
+train	0	The assignment was confusing for most of us
+train	0	I hate when my network disconnects
+train	0	Everyone was quiet during the test
+train	0	No one has posted the timetable yet
+train	0	Let's start a new group for beginners
+train	0	The microphone is making a weird noise
+train	0	We should not make fun of anyone
+train	0	The screenshot is blurry on my phone
+train	0	I don't like the new update
+train	0	Thanks for being patient with me
+train	0	We can find another way to solve it
+train	1	You are useless and nobody wants you here
+train	1	Everyone should laugh at your stupid answer
+train	1	Get out of our group you loser
+train	1	Nobody likes you so stop talking
+train	1	You are too dumb to understand anything
+train	1	Your face is a joke
+train	1	We should all make fun of you
+train	1	Leave this team you are pathetic
+train	1	You are the worst person in this class
+train	1	Don't let that idiot join our game
+train	1	You ruin everything for everyone
+train	1	Everyone hates your annoying voice
+train	1	I hope they kick you out for being a loser
+train	1	What a stupid person you are
+train	1	Nobody wants to see your ugly face
+train	1	You are a complete embarrassment
+train	1	Go away you useless fool
+train	1	You don't deserve any friends
+train	1	You are so boring nobody cares about you
+train	1	Everyone should ignore this pathetic clown
+train	1	Your brain is completely useless
+train	1	Keep quiet you annoying idiot
+train	1	You are a laughing stock at school
+train	1	I hate you and your stupid ideas
+train	1	Don't invite that loser to the study group
+train	1	Every time you speak you sound dumb
+train	1	You are a joke and always will be
+train	1	You are too pathetic to play with us
+train	1	No one likes having you in the meeting
+train	1	We are all laughing at you
+train	1	You should quit because you are worthless
+train	1	You are the most annoying person here
+train	1	Keep that stupid kid out of our chat
+train	1	You look ridiculous in every picture
+train	1	What an ugly loser you are
+train	1	Shut up nobody wants your opinion
+train	1	You are such a pathetic joke
+train	1	We should spread that embarrassing photo of you
+train	1	Go away nobody wants you on this team
+train	1	Nobody will ever be friends with you
+train	1	You are a disgrace to the whole class
+train	1	I bet even your friends think you are dumb
+validation	0	Will you share the class notes tomorrow
+validation	0	I disagree with the final paragraph of your post
+validation	0	The game is boring when the server is down
+validation	0	Please invite our new teammate
+validation	0	That last bug was annoying
+validation	0	I could not hear your voice on the call
+validation	0	We should help everyone join the meeting
+validation	0	She asked them to stop calling him a loser
+validation	0	Nobody has answered my question yet
+validation	0	This design needs more work
+validation	1	You are a pathetic loser
+validation	1	Nobody wants your stupid comments
+validation	1	You are so dumb it is embarrassing
+validation	1	Get this annoying fool out of the team
+validation	1	Your voice is a joke to all of us
+validation	1	Go away you worthless idiot
+validation	1	We should all ignore you forever
+validation	1	Your ugly picture made everyone laugh
+validation	1	You are an embarrassment to this game
+validation	1	Leave our chat nobody likes you
+test	0	I can send you the solution later
+test	0	Your explanation needs a clearer example
+test	0	We lost but I enjoyed playing with you
+test	0	The font looks weird on my screen
+test	0	I hate this broken keyboard
+test	0	Please stop mocking the new player
+test	0	That mistake is easy to fix
+test	0	Everyone deserves a chance to speak
+test	0	I reported the message that called me stupid
+test	0	Can we invite another member to our group
+test	0	This is a terrible joke about a printer
+test	0	You are doing great so keep trying
+test	1	You are a useless idiot
+test	1	Everyone thinks your face is ugly
+test	1	Stop typing nobody likes you
+test	1	Kick this pathetic loser out
+test	1	You are too stupid for this course
+test	1	No one wants to be friends with you
+test	1	Keep this clown out of the group
+test	1	Your voice sounds ridiculous
+test	1	We will laugh at every answer you give
+test	1	You are a disgrace and nobody cares
+test	1	Go away you annoying loser
+test	1	Let's post his embarrassing photo again
